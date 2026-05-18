@@ -1,0 +1,12 @@
+{
+  "name": "gst-return-tracker-api",
+  "version": "1.0.0",
+  "description": "GST Return Status API proxy backend for your dashboard",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
